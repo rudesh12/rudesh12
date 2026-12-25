@@ -1,96 +1,101 @@
-<p align="center"><img src="banner.svg" alt="Rudesh Kumar, NIT Hamirpur 2027" width="100%"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Rudesh Kumar. I build things to learn how they really work.">
+</picture>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/rudesh-kumar-40712b280/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge"></a>
-<a href="https://leetcode.com/u/rudesh_kumar/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=white"></a>
-<a href="https://codolio.com/profile/rMVKlXq8"><img alt="Codolio" src="https://img.shields.io/badge/Codolio-171717?style=for-the-badge"></a>
-<a href="https://www.kaggle.com/rudeshkumar"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-171717?style=for-the-badge"></a>
-<a href="https://rudesh-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&logo=vercel&logoColor=white"></a>
-</p>
+Final-year Mathematics and Computing student at **NIT Hamirpur**, graduating in 2027. CGPA **9.07**, 2nd in my branch. I like making something useful out of as little as possible: free-tier servers, small budgets, one person's time.
 
-# Hey, I'm Rudesh 👋
+**LeetCode Knight**, 1993, top 2.79% · **580+** problems solved across platforms · **Amazon ML Summer School 2026**
 
-I build things to learn how they really work, and to make something useful out of as little as possible: free-tier servers, small budgets, one person's time.
-Final-year Mathematics and Computing student at **NIT Hamirpur** (CGPA 9.07).
+[LinkedIn](https://www.linkedin.com/in/rudesh-kumar-40712b280/) · [LeetCode](https://leetcode.com/u/rudesh_kumar/) · [Codolio](https://codolio.com/profile/rMVKlXq8) · [Kaggle](https://www.kaggle.com/rudeshkumar) · [Portfolio](https://rudesh-portfolio.vercel.app/)
 
-**LeetCode Knight** (1993) · 580+ problems across platforms on [Codolio](https://codolio.com/profile/rMVKlXq8) · **Amazon ML Summer School 2026**
+<br>
 
----
+## PokerPot
 
-## Things I've built
+**Real-time Texas Hold'em that keeps going when a server crashes.** &nbsp;[Play it](https://pokerpot.duckdns.org), free and without sign-up, or [watch it run](https://giganticlamb2671.grafana.net/public-dashboards/7184e3b6d0954ab0bec7aa8b684b7b3c).
 
-### ♠️ PokerPot: poker that keeps going when a server crashes
-[Play it](https://pokerpot.duckdns.org) · [See it running live](https://giganticlamb2671.grafana.net/public-dashboards/7184e3b6d0954ab0bec7aa8b684b7b3c) · Go · Redis · MySQL · React
+<a href="https://pokerpot.duckdns.org"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pokerpot-still.webp">
+  <img src="assets/pokerpot.webp" width="100%" alt="A real hand on PokerPot against three bots, from the deal to the winner.">
+</picture></a>
 
-Real-time Texas Hold'em with friends or bots, for play chips. I built it to learn distributed systems properly, using only a free cloud tier. The goal I set myself: a server should be able to crash in the middle of a hand without anyone losing the hand or a single chip.
-
-- Runs across several free-tier servers, with failover for the game servers and the cache.
-- When I kill the server running a table mid-hand, another one picks it up and the same hand finishes, in about 14 seconds.
-- Every chip is accounted for, and the live dashboard keeps checking that none have gone missing.
+- **A crash doesn't end the hand.** I killed the server that was running a live table. 13.8 seconds later another one carried on, and the same hand finished.
+- **No chip goes missing.** Every chip is accounted for, and the live dashboard keeps checking.
+- **It costs nothing to run.** Several free-tier servers, with failover for the game servers and the cache.
 
 I learned a lot from the things that broke along the way, and I'm happy to talk through them.
 
-### 📅 Cal Intern: a job finder for students
-[See how it looks](https://github.com/rudesh12/cal-intern-showcase) · [Live site](https://cal-intern-frontend.vercel.app) (private, [ask me](https://www.linkedin.com/in/rudesh-kumar-40712b280/)) · Go · Python · TypeScript · Next.js · PostgreSQL · Docker
+`Go` `Redis` `MySQL` `React` `WebSockets` `Grafana`
 
-<a href="https://github.com/rudesh12/cal-intern-showcase"><img align="right" width="165" src="https://raw.githubusercontent.com/rudesh12/cal-intern-showcase/main/pictures/phone.jpg" alt="Cal Intern on a phone: a list of jobs, each with a score"></a>
+<br>
 
-It started as a contest calendar I made for myself. Then I ran into the same problem with internships spread across dozens of sites, so it grew into this.
+## Cal Intern
 
-- **16,000+ open jobs** from **1,600+ companies** in one list.
-- Leaves out jobs you cannot apply to, and says why.
-- Puts the best matches first, and you can tune what "best" means.
-- Has a chat assistant that answers questions about the jobs.
-- Sends new matches by email.
+**An AI assistant that finds me real internships and first jobs.** &nbsp;[See the results](https://github.com/rudesh12/cal-intern-showcase).
 
-<br clear="right">
+<a href="https://github.com/rudesh12/cal-intern-showcase"><img src="assets/cal-intern.webp" width="100%" alt="Left: I ask which internships fit me best, and the assistant answers with real jobs and the reason for each. Right: the job list on a phone, best match first."></a>
 
-### 💸 Razor402: giving AI agents a wallet, without handing them your card
-[Code](https://github.com/rudesh12/Razor402) · Razorpay AI Buildathon 2026
+- **30,000+ open jobs from 1,800+ companies** in one list, best match first (December 2026).
+- **You ask in plain words.** The answer comes from today's jobs, never made-up ones, and says why each one fits.
+- **Leaves out jobs you can't apply to**, and says why.
+- **Your resume never leaves your browser.**
 
-The web has had a status code called **402 Payment Required** since 1997, reserved "for future use" and rarely used. I wondered whether AI agents that pay for things on their own could finally put it to work, so I built a prototype to find out.
+It started as a contest calendar I made for myself. Then I ran into the same problem with internships spread across dozens of sites, so it grew into this. It runs for me alone right now; if you want to try it, [message me](https://www.linkedin.com/in/rudesh-kumar-40712b280/).
 
-- An agent can pay for an API only within limits a person has approved.
-- Payments are built to never go through twice, and every step is kept in a record that shows if anyone changes it.
+`Go` `Python` `TypeScript` `Next.js` `PostgreSQL` `Docker` `LLM tool calling`
 
-### 🌊 AidSync 3D: disaster response from drone photos
-[Live demo](https://aid-sync.vercel.app/) · PyTorch · COLMAP · LightGlue
+<br>
 
-A team project to help rescuers see a disaster area before they get there. My part was two pieces:
+## Razor402
 
-- Turning ordinary aerial photos into a 3D model of the area.
+**A wallet for AI agents, without handing them your card.** &nbsp;[Code](https://github.com/rudesh12/Razor402) · [5-minute pitch](https://youtu.be/hb4UagP_dsM)
+
+<a href="https://github.com/rudesh12/Razor402"><img src="assets/razor402.webp" width="380" align="right" alt="Razor402's own attack test: prompt injection, confused deputy, replay, budget drain and a cancelled order. All five defended."></a>
+
+The web has had a status code called **402 Payment Required** since 1997, reserved "for future use" and rarely used. I wondered whether AI agents that pay for things on their own could finally put it to work.
+
+- An agent can only pay within limits a person has approved.
+- It stops all five attacks in its own test, prompt injection included.
+- The same payment can't be charged twice.
+
+Built for the Razorpay AI Buildathon 2026.
+
+<br clear="all">
+
+## AidSync 3D
+
+**Lets rescuers see a disaster area before they get there.** &nbsp;[Live demo](https://aid-sync.vercel.app/)
+
+<a href="https://aid-sync.vercel.app/"><img src="assets/aidsync.webp" width="380" align="right" alt="A 3D model of a church made of thousands of points, rebuilt from ordinary photos."></a>
+
+A team project. My part was two pieces:
+
+- Turning ordinary photos into a 3D model of the place. The building here is one of those models, straight from the photos.
 - Predicting how a flood is likely to spread from the footage we have.
 
-### Smaller ones
-- **[PixelPro](https://photoeditor-frontend.vercel.app/)**: edit photos by just typing what you want.
-- **[House Price Predictor](https://house-price-predictor-deploy.vercel.app/)**: a tuned LightGBM model behind a small web app. [Notebook](https://www.kaggle.com/code/rudeshkumar/houseprice-remaster)
-- **[Calendar](https://calendar-frontend-five.vercel.app/)**: a simple calendar app with its own backend.
+`PyTorch` `COLMAP` `LightGlue`
 
-*PokerPot, Cal Intern and the ML models and pipeline for AidSync 3D have private source code; I'm happy to walk anyone through them.*
+<br clear="all">
 
----
+## Smaller projects
 
-## Wins along the way
+- [PixelPro](https://photoeditor-frontend.vercel.app/): edit a photo by typing what you want.
+- [House Price Predictor](https://house-price-predictor-deploy.vercel.app/): a tuned LightGBM model behind a small web app ([notebook](https://www.kaggle.com/code/rudeshkumar/houseprice-remaster)).
 
-- 🏆 **Winner, CodeQuest Chronicles** ([certificate](https://drive.google.com/file/d/1Yvp2l06pEFVTjJLZgblbxrdDvFns_47d/view?usp=sharing))
-- 🏆 **Winner, E-Cell Bulls Clash, NIT Hamirpur** ([certificate](https://drive.google.com/file/d/1yfSZz-rzShF6TVKPJAxCG8yoVB0HudKS/view?usp=sharing))
-- **Dark Pattern Buster 2023:** Grand Finalist, led a team of 5 on spotting fake reviews ([certificate](https://drive.google.com/file/d/10KKMDoKk50dCTNCclFYCDXHXdkdmHbFL/view?usp=sharing))
-- **Kaggle:** 4th of 30 teams in Global Hack Week Data; 366/929 in Image Matching Challenge 2024. Authored 65+ notebooks, around 50 public notebooks.
-- **Flipkart Gridlock 2.0** and **Smart India Hackathon** participant
+Both run on free servers that go to sleep, so the first answer can take a minute.
 
-## Around campus
+## Wins
 
-Web Lead at **CSEC NITH**, where I help run hackathons like HackSecure and HACK 5.0.
-Coordinator at **MatCom NITH**, presented AidSync 3D in Nimbus event at college.
+- **Winner**, CodeQuest Chronicles ([certificate](https://drive.google.com/file/d/1Yvp2l06pEFVTjJLZgblbxrdDvFns_47d/view?usp=sharing))
+- **Winner**, E-Cell Bulls Clash, NIT Hamirpur ([certificate](https://drive.google.com/file/d/1yfSZz-rzShF6TVKPJAxCG8yoVB0HudKS/view?usp=sharing))
+- **Grand Finalist**, Dark Pattern Buster 2023: led a team of 5 on spotting fake reviews ([certificate](https://drive.google.com/file/d/10KKMDoKk50dCTNCclFYCDXHXdkdmHbFL/view?usp=sharing))
+- **Kaggle**: 4th of 30 teams in Global Hack Week Data, 366th of 929 in Image Matching Challenge 2024, around 50 public notebooks
 
-## What I reach for
+## A bit more
 
-<p>
-<img alt="Go, Python, C++, TypeScript, FastAPI, React, Next.js, MySQL, PostgreSQL, Redis, MongoDB, Docker, GitHub Actions, PyTorch" src="https://skillicons.dev/icons?i=go,python,cpp,ts,fastapi,react,nextjs,mysql,postgres,redis,mongodb,docker,githubactions,pytorch&perline=7">
-</p>
+**What I reach for:** Go, Python, C++, TypeScript and SQL · FastAPI, React and Next.js · PostgreSQL, MySQL, Redis and MongoDB · Docker and GitHub Actions · PyTorch, and serving models behind APIs
 
-Also SQL, and training ML models and serving them behind APIs.
+**Around campus:** Web Lead at CSEC NITH, where I help run hackathons like HackSecure and HACK 5.0. Coordinator at MatCom NITH.
 
-## Say hi
-
-The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/rudesh-kumar-40712b280/).
+The code of PokerPot, Cal Intern and the ML part of AidSync 3D is private, but I'm happy to walk you through any of it. [LinkedIn](https://www.linkedin.com/in/rudesh-kumar-40712b280/) is the quickest way to reach me.
