@@ -32,7 +32,7 @@ I learned a lot from the things that broke along the way, and I'm happy to talk 
 
 ## Cal Intern
 
-**An AI assistant that finds me real internships and first jobs.** &nbsp;[See the results](https://github.com/rudesh12/cal-intern-showcase).
+**An AI assistant that finds me real internships and first jobs.** &nbsp;[Live site](https://cal-intern-frontend.vercel.app) (private) · [See the results](https://github.com/rudesh12/cal-intern-showcase)
 
 <a href="https://github.com/rudesh12/cal-intern-showcase"><img src="assets/cal-intern.webp" width="100%" alt="Left: I ask which internships fit me best, and the assistant answers with real jobs and the reason for each. Right: the job list on a phone, best match first."></a>
 
@@ -49,7 +49,7 @@ It started as a contest calendar I made for myself. Then I ran into the same pro
 
 ## Razor402
 
-**A wallet for AI agents, without handing them your card.** &nbsp;[Code](https://github.com/rudesh12/Razor402) · [5-minute pitch](https://youtu.be/hb4UagP_dsM)
+**A wallet for AI agents, without handing them your card.** &nbsp;[Code](https://github.com/rudesh12/Razor402)
 
 <a href="https://github.com/rudesh12/Razor402"><img src="assets/razor402.webp" width="380" align="right" alt="Razor402's own attack test: prompt injection, confused deputy, replay, budget drain and a cancelled order. All five defended."></a>
 
